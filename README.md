@@ -1,7 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset=".github/assets/readme-header-dark.png">
-  <img alt="CarrierNote" src=".github/assets/readme-header-light.png" width="640">
-</picture>
+<img alt="CarrierNote: waste transfer notes, from Claude" src=".github/assets/readme-banner.jpg" width="100%">
 
 # CarrierNote for Claude
 
