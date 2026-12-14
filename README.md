@@ -1,4 +1,4 @@
-<img alt="CarrierNote: waste transfer notes, from Claude" src=".github/assets/readme-banner.jpg" width="100%">
+<img alt="CarrierNote: waste transfer notes, from Claude" src="https://carriernote.co.uk/images/github/readme-banner.jpg" width="100%">
 
 # CarrierNote for Claude
 
